@@ -1,5 +1,4 @@
-public class demo {
-    public class SimpleMath {
+       public class demo {
 
         static int multiply(int a, int b) {
             int product = a * b;
@@ -19,4 +18,4 @@ public class demo {
             System.out.println(label + ": " + sum);
         }
     }
-}
+
